@@ -1,0 +1,5 @@
+numpy
+polars
+xgboost
+lightgbm
+rapidfuzz

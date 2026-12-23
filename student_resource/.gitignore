@@ -1,0 +1,27 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+
+# Competition datasets
+dataset/
+
+# Generated outputs
+output/
+output_fixed/
+
+# Large submission archive
+*.zip
+
+# Temporary files
+.DS_Store
+Thumbs.db
+
+# Credentials
+.env
+.env.*
+!.env.example
+
+# Model binaries - add selected models explicitly later
+*.pkl
